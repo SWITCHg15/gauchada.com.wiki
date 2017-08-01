@@ -1,0 +1,1 @@
+[Entrevista 2 - Revisión 2](https://github.com/SWITCHg15/gauchada.com/blob/master/Entrevista2%20-%20Revisi%C3%B3n%202%20-%2028-03.doc)
