@@ -1,5 +1,6 @@
-[Plan de Gestión de Proyecto Anexo de Administración del Tratamiento de Riesgos](https://github.com/SWITCHg15/gauchada.com/blob/master/IS2_Riesgos.doc.docx)
+# Entrega 3
 
+[Plan de Gestión de Proyecto Anexo de Administración del Tratamiento de Riesgos](https://github.com/SWITCHg15/gauchada.com/blob/master/IS2_Riesgos.doc.docx)
 
 [Riesgos](https://github.com/SWITCHg15/gauchada.com/blob/master/IS2_Riesgos.doc.docx)
 
