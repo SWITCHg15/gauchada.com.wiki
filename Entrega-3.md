@@ -4,3 +4,5 @@
 
 [Riesgos](https://github.com/SWITCHg15/gauchada.com/blob/master/IS2_Riesgos.doc.docx)
 
+[Riesgos Corregido](https://github.com/SWITCHg15/gauchada.com/blob/master/IS2_Riesgos.doc.docx)
+
